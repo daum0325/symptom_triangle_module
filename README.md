@@ -1,0 +1,2 @@
+# symptom_triangle_module
+Datamining_project_2026_1
